@@ -31,7 +31,7 @@ What do you each hope to learn or gain from the CS capstone? What would make you
 Capture your understandings here:
 * _Nikki: I am looking to have a large role in a project from start to finish. Particularly, using the planning tools I've learned in previous classes._
 * _George: I wanna build something that facilitates the learning of processing/programming. And helps introduce people to computer generated art._
-* _Ben: I find it exciting to work in an independent team to practice making our own goals and managing our workload. _
+* _Ben: I find it exciting to work in an independent team to practice making our own goals and managing our workload._
 * _Cooper: I'm excited to combine my programming skills with artistic creativity. I'm particularly interested in working to create a unique aesthetic. I'd also like to gain the skills to continue to combine CS and art._
 
 ## Team Goals
