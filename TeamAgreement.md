@@ -6,7 +6,7 @@ _Note this repository is public. If there is information you prefer not to write
 
 ## Team Name
 
-# The Druids
+#### The Druids
 
 ## Collaborative Climate
 
