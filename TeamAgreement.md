@@ -22,7 +22,7 @@ Discuss your prior experiences as relevant to the CS capstone in general and you
 Capture your understandings here:
 * _Nikki: I've taken a class with the client, Justin Lincoln. I have worked on a four person, semester long, group project before. I am a computer science major!_
 * _George: I have lots of experience with processing, including experience with Justin while he taught processing in class. I've used java and python to control processing. I follow Dan on youtube._
-* _Ben: I have begun completion of a Coursara processing course. I have great control of my voice. Such great control, that I am a leader in the Schwa *a-cappella*. I've not only begun, but have also finished intro to music tech! _
+* _Ben: I have begun completion of a Coursara processing course. I have great control of my voice. Such great control, that I am a leader in the Schwa *a-cappella*. I've not only begun, but have also finished intro to music tech!_
 * _Cooper: I've recently taken a course with the client, Justin Lincoln, in which I quickly explored video manipulation. I have also worked in a semester-long group project._
 
 ## Individual goals
